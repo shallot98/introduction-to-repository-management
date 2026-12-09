@@ -1,0 +1,24 @@
+# Default owner for everything
+* @shallot98
+
+# Documentation files
+*.md @shallot98
+docs/ @shallot98
+
+# Python source code
+*.py @shallot98
+src/ @shallot98
+
+# Configuration files
+*.json @shallot98
+*.yml @shallot98
+*.yaml @shallot98
+
+
+
+
+
+
+
+
+
